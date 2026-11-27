@@ -1,0 +1,19 @@
+/* ===== style.css: vài dòng CSS riêng, còn lại dùng Bootstrap ===== */
+body          { background: #faf6f0; }
+.bg-coffee    { background: #3e2723; }          /* nâu cà phê: menu + footer */
+.text-gold    { color: #d4a373; }
+.btn-gold     { background: #d4a373; color: #fff; }
+.btn-gold:hover { background: #b9874f; color: #fff; }
+
+/* Ảnh lớn đầu trang chủ: ảnh nền + lớp phủ tối để chữ trắng dễ đọc */
+.hero {
+    background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+                url('img/hero.jpg') center / cover;   /* đường dẫn tính từ file CSS */
+    color: #fff;
+    border-radius: 1rem;
+    padding: 5rem 2rem;
+}
+
+/* Ảnh trong thẻ món: cùng chiều cao, cắt vừa khung */
+.card-img-top  { height: 180px; object-fit: cover; }
+.card          { border: 0; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
